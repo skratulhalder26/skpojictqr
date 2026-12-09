@@ -1,0 +1,16 @@
+Quick QR Scanner — EXE বানানোর সহজ নির্দেশনা
+
+আপনি সরাসরি EXE ফাইল চেয়েছেন। এই ZIP-এ EXE বানানোর স্বয়ংক্রিয় GitHub ব্যবস্থা যোগ করা হয়েছে।
+এই চ্যাট থেকে Windows-এর EXE সরাসরি কম্পাইল করা যাচ্ছে না, তাই একবার GitHub-এ ZIP-এর ফাইলগুলো আপলোড করতে হবে।
+
+ধাপ ১: ZIP Extract করুন।
+ধাপ ২: https://github.com এ যান এবং বিনামূল্যে অ্যাকাউন্ট খুলুন / Sign in করুন।
+ধাপ ৩: New repository চাপুন। নাম দিন Quick-QR-Scanner। Public বা Private যেকোনোটি বেছে Create repository করুন।
+ধাপ ৪: Add file > Upload files চাপুন। ZIP Extract করা ফোল্ডারের ভেতরের সব ফাইল ও .github ফোল্ডারসহ আপলোড করুন। Commit changes চাপুন।
+ধাপ ৫: Repository-তে Actions ট্যাব খুলুন। "Build Windows EXE" workflow বেছে Run workflow চাপুন (অথবা ফাইল আপলোডের পর এটি নিজে থেকেই শুরু হবে)।
+ধাপ ৬: কাজ শেষ হলে Actions-এর সফল workflow run খুলুন। নিচে Artifacts থেকে QuickQRScanner-Windows ডাউনলোড করুন।
+ধাপ ৭: ডাউনলোড করা artifact ZIP Extract করুন। ভেতরে QuickQRScanner.exe পাবেন। ডাবল ক্লিক করে চালান।
+
+EXE চালু হলে Windows system tray-তে আইকন থাকবে। Ctrl + Space চাপলে স্ক্রিনে QR কোড খুঁজে পাবে এবং HTTP/HTTPS লিংক নতুন ট্যাবে খুলবে।
+
+নোট: GitHub-এ ফাইল আপলোড করা এবং Actions চালানোর জন্য আপনাকে নিজে এই ধাপগুলো করতে হবে। GitHub অ্যাকাউন্টের পাসওয়ার্ড কাউকে দেবেন না।
